@@ -5,8 +5,8 @@ query1.RECSQL("SELECT SIRKET FROM NETSIS..SIRKETLER30 ORDER BY SIRKETYILI DESC")
 <br>
 Do While Not query1.EOF
 <br>
-SIRKET_C.Items.Add(query1.FIELDBYNAME("SIRKET").AsString)
+&nbsp;&nbsp;  SIRKET_C.Items.Add(query1.FIELDBYNAME("SIRKET").AsString)
 <br>
-query1.Next '
+&nbsp;&nbsp;  query1.Next '
 <br>
 Loop
